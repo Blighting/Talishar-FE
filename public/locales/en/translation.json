@@ -2183,6 +2183,10 @@
     "SCROLL_LEFT": "Scroll permanents left",
     "SCROLL_RIGHT": "Scroll permanents right"
   },
+  "PITCH_DISPLAY": {
+    "CHI": "Chi",
+    "RESOURCES": "Resources"
+  },
   "PLAY": {
     "ADVANCE_REPLAY": "Advance replay"
   },

@@ -2132,6 +2132,10 @@
     "SCROLL_LEFT": "Desplazar permanentes a la izquierda",
     "SCROLL_RIGHT": "Desplazar permanentes a la derecha"
   },
+  "PITCH_DISPLAY": {
+    "CHI": "Chi",
+    "RESOURCES": "Recursos"
+  },
   "PLAY": {
     "ADVANCE_REPLAY": "Avanzar repetición"
   },

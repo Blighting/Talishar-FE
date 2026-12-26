@@ -1631,6 +1631,10 @@
     "SCROLL_LEFT": "Faire défiler les permanents vers la gauche",
     "SCROLL_RIGHT": "Faire défiler les permanents vers la droite"
   },
+  "PITCH_DISPLAY": {
+    "CHI": "Chi",
+    "RESOURCES": "Ressources"
+  },
   "PLAY": {
     "ADVANCE_REPLAY": "Relecture avancée"
   },

@@ -1596,6 +1596,10 @@
     "SCROLL_LEFT": "向左滚动永久物",
     "SCROLL_RIGHT": "向右滚动永久物"
   },
+  "PITCH_DISPLAY": {
+    "CHI": "Chi",
+    "RESOURCES": "资源"
+  },
   "PLAY": {
     "ADVANCE_REPLAY": "推进回放"
   },

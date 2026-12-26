@@ -1596,6 +1596,10 @@
     "SCROLL_LEFT": "パーマネントを左にスクロール",
     "SCROLL_RIGHT": "パーマネントを右にスクロール"
   },
+  "PITCH_DISPLAY": {
+    "CHI": "Chi",
+    "RESOURCES": "リソース"
+  },
   "PLAY": {
     "ADVANCE_REPLAY": "リプレイを進める"
   },
