@@ -266,6 +266,17 @@
     },
     "SORT": "Sort"
   },
+  "ATTACK_EFFECTS": {
+    "BASE": "{{value}} base",
+    "BLOCKED": "{{total}} − {{amount}} blocked",
+    "DAMAGE": "{{damage}} damage",
+    "DOMINATE": "Dominate",
+    "GO_AGAIN": "Go again",
+    "ON_HIT": "On hit",
+    "OVERPOWER": "Overpower",
+    "POWER": "Power",
+    "PREVENTED": "{{total}} − {{amount}} prevented"
+  },
   "CHAIN_LINK_SUMMARY": {
     "ATTACK": "Attack",
     "ATTACK_MODIFIERS": "Attack modifiers",
